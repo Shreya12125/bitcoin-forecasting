@@ -1,0 +1,7 @@
+Test,Purpose,Result,Implication
+ADF (Prices),Stationarity,Non-Stationary,Need differencing (d=1)
+ADF (Returns),Stationarity,Stationary,Ready for modeling
+KPSS (Prices),Stationarity,Non-Stationary,Confirms ADF result
+Ljung-Box (Prices),Autocorrelation,Significant AC,Time series modeling justified
+McLeod-Li (Sq. Returns),Volatility Clustering,ARCH Effects Present,GARCH model needed
+Jarque-Bera (Returns),Normality,Non-Normal,Fat tails present

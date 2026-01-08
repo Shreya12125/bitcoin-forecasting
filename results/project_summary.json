@@ -1,0 +1,13 @@
+{
+    "Project": "Bitcoin Price Forecasting: Comparative Study",
+    "Period": "2019-2024",
+    "Models_Evaluated": 6,
+    "Best_Model": "MS-AR",
+    "Best_RMSE": 1032.9467876151346,
+    "Best_MAPE": 1.7902895885488015,
+    "Best_R2": 0.9331146378690992,
+    "Total_Observations": 2191,
+    "Training_Period": "2019-2023",
+    "Test_Period": "2023-2024",
+    "Key_Finding": "Traditional models outperform deep learning with limited data"
+}

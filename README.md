@@ -11,7 +11,7 @@ Predict Bitcoin closing prices 7 days ahead using linear, nonlinear, and deep le
 
 ## Models
 1. ARIMA - Linear model
-2. SARIMA - Seasonal linear model
+2. Holt - Holt's linear model
 3. GARCH - Nonlinear volatility model
 4. Exponential Smoothing - Nonlinear smoothing
 5. LSTM - Deep learning model
